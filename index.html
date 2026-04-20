@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MI ESTILO | Urban & Streetwear</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo-container">
+            <img src="img/logo.png" alt="Logo Mi Estilo" class="logo">
+        </div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#nosotros">Acerca de</a></li>
+                <li><a href="#productos">Productos</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+                <li>
+                    <button id="btn-abrir-carrito" class="cart-btn">
+                        🛒 Carrito <span id="contador-carrito" class="badge">0</span>
+                    </button>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h1>Tu estilo no se negocia, se impone.</h1>
+            <p>No seguimos tendencias, las dictamos. En el asfalto no hay espacio para lo común, y tu ropa debería decir lo mismo. Creamos piezas diseñadas para quienes no piden permiso para destacar, 
+            combinando la esencia del grafiti con el lujo de lo auténtico. Rompe el molde, aduéñate de la calle: esto es MI ESTILO.</p>
+            <a href="#productos" class="btn-primary">Ver Colección</a>
+        </div>
+    </section>
+
+    <section id="nosotros" class="about-section">
+        <div class="about-text">
+            <h2>Nuestra Historia</h2>
+            <p>MI ESTILO no es solo una tienda, es un movimiento. Nacimos en las calles, inspirados por la cultura urbana, el hip-hop y la libertad de expresión de la década de los 90. Nuestro recorrido en el ámbito de la moda se basa en rescatar la esencia de lo clásico y fusionarlo con las tendencias modernas, creando prendas que no solo visten, sino que cuentan una historia.</p>
+        </div>
+        <div class="about-image">
+            <img src="img/fondo2.png" alt="Arte urbano y concepto de Mi Estilo">
+        </div>
+    </section>
+
+    <section id="productos" class="products-section">
+        <div class="products-header">
+            <h2>Nuestros Estilos</h2>
+            <p>Nuestras colecciones son el resultado de una curaduría obsesiva por los detalles. En MI ESTILO, 
+            seleccionamos textiles de alto gramaje y fibras premium, 
+            como algodones peinados de 300g y mezclas técnicas que garantizan que la prenda mantenga su estructura y caída perfecta tras cada uso. 
+            Cada corte está diseñado bajo una arquitectura oversize y ergonómica, permitiendo una libertad de movimiento total sin perder la sofisticación de la silueta.
+            </p>
+        </div>
+
+        <div class="filtros-container">
+            <button class="btn-filtro activo" data-filtro="todos">Todos</button>
+            <button class="btn-filtro" data-filtro="superiores">Superiores</button>
+            <button class="btn-filtro" data-filtro="inferiores">Inferiores</button>
+            <button class="btn-filtro" data-filtro="conjuntos">Conjuntos</button>
+        </div>
+        
+        <div class="gallery-grid">
+            <div class="product-card" data-categoria="superiores">
+                <img src="img/modelo1.png" alt="Modelo Streetwear 1">
+                <div class="product-info">
+                    <h3>Oversize Classic 90s</h3>
+                    <p class="precio">$105.000</p>
+                    <button class="btn-add-cart" data-id="1" data-nombre="Oversize Classic 90s" data-precio="105000" data-img="img/modelo1.png">Añadir al Carrito</button>
+                </div>
+            </div>
+            <div class="product-card" data-categoria="inferiores">
+                <img src="img/modelo2.png" alt="Modelo Streetwear 2">
+                <div class="product-info">
+                    <h3>Chompa Urban Pastel</h3>
+                    <p class="precio">$150.000</p>
+                    <button class="btn-add-cart" data-id="2" data-nombre="Chompa Urban Pastel" data-precio="150000" data-img="img/modelo2.png">Añadir al Carrito</button>
+                </div>
+            </div>
+            <div class="product-card" data-categoria="superiores">
+                <img src="img/modelo3.png" alt="Modelo Streetwear 3">
+                <div class="product-info">
+                    <h3>Chaqueta Doble Faz</h3>
+                    <p class="precio">$265.000</p>
+                    <button class="btn-add-cart" data-id="3" data-nombre="Chaqueta Doble Faz" data-precio="265000" data-img="img/modelo3.png">Añadir al Carrito</button>
+                </div>
+            </div>
+            <div class="product-card" data-categoria="superiores">
+                <img src="img/modelo4.png" alt="Modelo Streetwear 4">
+                <div class="product-info">
+                    <h3>Chaqueta Urbana</h3>
+                    <p class="precio">$180.000</p>
+                    <button class="btn-add-cart" data-id="4" data-nombre="Chaqueta Urbana" data-precio="180000" data-img="img/modelo4.png">Añadir al Carrito</button>
+                </div>
+            </div>
+            <div class="product-card" data-categoria="conjuntos">
+                <img src="img/modelo5.png" alt="Modelo Streetwear 5">
+                <div class="product-info">
+                    <h3>Conjunto Street Pastel</h3>
+                    <p class="precio">$200.000</p>
+                    <button class="btn-add-cart" data-id="5" data-nombre="Conjunto Street Pastel" data-precio="200000" data-img="img/modelo5.png">Añadir al Carrito</button>
+                </div>
+            </div>
+            <div class="product-card" data-categoria="conjuntos">
+                <img src="img/modelo6.png" alt="Modelo Streetwear 6">
+                <div class="product-info">
+                    <h3>Combo Classic Street Neutral</h3>
+                    <p class="precio">$365.000</p>
+                    <button class="btn-add-cart" data-id="6" data-nombre="Combo Classic Street Neutral" data-precio="365000" data-img="img/modelo6.png">Añadir al Carrito</button>
+                </div>
+            </div>
+            <div class="product-card" data-categoria="conjuntos">
+                <img src="img/modelo7.png" alt="Modelo Streetwear 7">
+                <div class="product-info">
+                    <h3>Conjunto Street Pastel</h3>
+                    <p class="precio">$200.000</p>
+                    <button class="btn-add-cart" data-id="7" data-nombre="Conjunto Street Pastel" data-precio="200000" data-img="img/modelo7.png">Añadir al Carrito</button>
+                </div>
+            </div>
+            <div class="product-card" data-categoria="conjuntos">
+                <img src="img/modelo8.png" alt="Modelo Streetwear 8">
+                <div class="product-info">
+                    <h3>Camisas Street Classic C/u</h3>
+                    <p class="precio">$85.000</p>
+                    <button class="btn-add-cart" data-id="8" data-nombre="Camisas Street Classic C/u" data-precio="85000" data-img="img/modelo8.png">Añadir al Carrito</button>
+                </div>
+            </div>
+            <div class="product-card" data-categoria="conjuntos">
+                <img src="img/modelo9.png" alt="Modelo Streetwear 9">
+                <div class="product-info">
+                    <h3>Conjunto Street Gama</h3>
+                    <p class="precio">$395.000</p>
+                    <button class="btn-add-cart" data-id="9" data-nombre="Conjunto Street Gama" data-precio="395000" data-img="img/modelo9.png">Añadir al Carrito</button>
+                </div>
+            </div>
+            <div class="product-card" data-categoria="conjuntos">
+                <img src="img/modelo10.png" alt="Modelo Streetwear 10">
+                <div class="product-info">
+                    <h3>Oversize Urban</h3>
+                    <p class="precio">$110.000</p>
+                    <button class="btn-add-cart" data-id="10" data-nombre="Oversize Urban" data-precio="110000" data-img="img/modelo10.png">Añadir al Carrito</button>
+                </div>
+            </div>
+            <div class="product-card" data-categoria="conjuntos">
+                <img src="img/modelo11.png" alt="Modelo Streetwear 11">
+                <div class="product-info">
+                    <h3>Conjunto Street Nice</h3>
+                    <p class="precio">$95.000</p>
+                    <button class="btn-add-cart" data-id="11" data-nombre="Conjunto Street Nice" data-precio="95000" data-img="img/modelo11.png">Añadir al Carrito</button>
+                </div>
+            </div>
+            <div class="product-card" data-categoria="conjuntos">
+                <img src="img/modelo12.png" alt="Modelo Streetwear 12">
+                <div class="product-info">
+                    <h3>Chaqueta Urban Premium</h3>
+                    <p class="precio">$285.000</p>
+                    <button class="btn-add-cart" data-id="12" data-nombre="Chaqueta Urban Premium" data-precio="285000" data-img="img/modelo12.png">Añadir al Carrito</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="contact-section">
+        <h2>Conecta con nosotros</h2>
+        <p>¿Tienes dudas o quieres hacer un pedido personalizado? Escríbenos.</p>
+        <div class="contact-info">
+            <p><strong>WhatsApp:</strong> +57 3208034539</p>
+            <p><strong>Instagram:</strong> @miestilo_urban</p>
+            <p><strong>TikTok:</strong> @miestilo.90s</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 MI ESTILO. Todos los derechos reservados.</p>
+    </footer>
+
+    <div class="carrito-overlay" id="carrito-overlay"></div>
+    <div class="carrito-sidebar" id="carrito-sidebar">
+        <div class="carrito-header">
+            <h2>Tu Carrito</h2>
+            <button id="btn-cerrar-carrito" class="btn-close">X</button>
+        </div>
+        <div class="carrito-items" id="contenedor-items-carrito">
+            <p class="carrito-vacio">El carrito está vacío.</p>
+        </div>
+        <div class="carrito-footer">
+            <h3>Total: $<span id="precio-total">0</span></h3>
+            <button id="btn-finalizar-compra" class="btn-primary" style="width: 100%; margin-top: 15px;">Finalizar Compra por WhatsApp</button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
+
